@@ -615,4 +615,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0175-combine-two-tables](https://github.com/Dhasharath04/DSA/tree/master/0175-combine-two-tables) |
 | [0176-second-highest-salary](https://github.com/Dhasharath04/DSA/tree/master/0176-second-highest-salary) |
+| [1741-find-total-time-spent-by-each-employee](https://github.com/Dhasharath04/DSA/tree/master/1741-find-total-time-spent-by-each-employee) |
 <!---LeetCode Topics End-->
